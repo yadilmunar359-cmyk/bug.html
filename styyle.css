@@ -1,0 +1,19 @@
+img{
+    width: 50%;
+}
+.heading{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+}
+
+    
+.fa-brands{
+    width: 20%;
+    height: 20%;
+    align-items: end;
+}
